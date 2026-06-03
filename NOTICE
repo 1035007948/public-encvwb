@@ -1,0 +1,20 @@
+环境噪声投诉采样证据归档可视化规则沙盒
+Copyright (c) 2024
+
+本软件使用以下第三方组件：
+
+- Vue.js (MIT License)
+- Element Plus (MIT License)
+- Pinia (MIT License)
+- ECharts (Apache License 2.0)
+- VueUse (MIT License)
+- Vite (MIT License)
+- TypeScript (Apache License 2.0)
+- Zod (MIT License)
+- dayjs (MIT License)
+- lodash-es (MIT License)
+- localforage (MIT License)
+- papaparse (MIT License)
+- uuid (MIT License)
+
+以上组件的完整许可证文本可在其各自的代码库中找到。
