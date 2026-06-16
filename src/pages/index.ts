@@ -1,6 +1,0 @@
-export { default as DashboardPage } from './DashboardPage.vue'
-export { default as ComplaintListPage } from './ComplaintListPage.vue'
-export { default as SamplingWorkspacePage } from './SamplingWorkspacePage.vue'
-export { default as AnomalyQueuePage } from './AnomalyQueuePage.vue'
-export { default as EvidenceArchivePage } from './EvidenceArchivePage.vue'
-export { default as ImportExportPage } from './ImportExportPage.vue'
